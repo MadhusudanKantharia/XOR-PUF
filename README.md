@@ -1,1 +1,1 @@
-# XOR-PUF
+Contains submission for the assignment of the course CS771 under Prof. Purushottam Kar in 2025-26-I semester. 
